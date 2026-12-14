@@ -8,7 +8,7 @@ export default defineConfig({
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
-  base: 'https://XaragameIsHere.github.io/fictionsofafricafinal/',
+  base: 'https://xaragameishere.com/FictionsOfAfricaFinal/',
   plugins: [
     react(),
     babel({ presets: [reactCompilerPreset()] })
