@@ -5,14 +5,14 @@
   --border: #e5e4e7;
   --code-bg: #f4f3ec;
   --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
+  --accent-bg: rgba(100, 55, 134, 0.87);
   --accent-border: rgba(170, 59, 255, 0.5);
   --social-bg: rgba(244, 243, 236, 0.5);
   --shadow:
     rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
 
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: 'HelveticaNeue', system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
   font: 18px/145% var(--sans);
@@ -30,13 +30,21 @@
   }
 }
 
+@font-face {
+  font-family: 'Helvetica Neue';
+  src: url('./assets/Fonts/HelveticaNeue.ttf') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --text: #9ca3af;
     --text-h: #f3f4f6;
-    --bg: #16171d;
+    --bg: #ffffff;
     --border: #2e303a;
-    --code-bg: #1f2028;
+    --code-bg: #c4c6d6;
     --accent: #c084fc;
     --accent-bg: rgba(192, 132, 252, 0.15);
     --accent-border: rgba(192, 132, 252, 0.5);
@@ -54,27 +62,37 @@ body {
   margin: 0;
 }
 
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+button {
+  border: 0px;
+  background-color: #08060d;
+}
+
+button:hover {
+  color: #ddab22; /* pick any color */
+}
+
+button h1 {
+  color: inherit;
+}
+
+.textbg
+{
+  flex: 2;
+  background-color: #000000;
+  padding: 50px;
 }
 
 h1,
-h2 {
-  font-family: var(--heading);
+h2,
+h3
+{
+  font-family: 'Helvetica Neue';
   font-weight: 500;
   color: var(--text-h);
 }
 
 h1 {
-  font-size: 56px;
+  font-size: 60px;
   letter-spacing: -1.68px;
   margin: 32px 0;
   @media (max-width: 1024px) {
@@ -83,7 +101,17 @@ h1 {
   }
 }
 h2 {
-  font-size: 24px;
+  font-size: 72px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  color: #ddab22;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+h3 {
+  font-size: 56px;
   line-height: 118%;
   letter-spacing: -0.24px;
   margin: 0 0 8px;

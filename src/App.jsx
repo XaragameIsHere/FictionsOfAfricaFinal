@@ -1,121 +1,60 @@
 import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
 import './App.css'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+  
+    <div id="root" style={{  overflow: 'hidden', position: 'relative',  backgroundPosition: 'center', backgroundSize: 'cover', backgroundRepeat: 'no-repeat', width: '100%', height: '100vh'}}>
+        <div style={{display: "flex", flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', boxSizing: 'border-box', backgroundColor: '#000000', width: '100%', minHeight: '100px', padding: '0 50px'}}>
+            <h1>Primitive Africa Archives</h1>
+            <div>
+              <button><h1 style={{margin: 0, padding: 10, textAlign: 'right'}}>Learn</h1></button>
+              <button><h1 style={{margin: 0, padding: 10, textAlign: 'right'}}>Donate</h1></button>
+              <button><h1 style={{margin: 0, padding: 10, textAlign: 'right'}}>Search</h1></button>
+            </div>
+        </div>  
+        <div id="page-content" style={{margin: 0, overflowY: 'scroll', display: 'flex', height: '100%', justifyContent: 'space-around'}}>
+          
+          <div style={{ display: 'flex', flexDirection: 'column', width: '100%' }}>
+            <div style={{ display: 'flex', flexDirection: 'row' }}>
+              
+              <div className='textbg'>
+                <h2 style={{textAlign: 'center'}}>
+                  Umuofia: A Safari into the past
+                </h2>
+                <h3>
+                Umuofia was a tribe in the primitive lower Niger around the turn of the 19th century. A tribe that strongly resisted liberation from much more primordial traditions of the past. Ultimately falling into irrelevancy due to their resistance towards missionaries attempting to help the tribes of the lower Niger into modernity. 
+                <br/><br/>
+                Accounts and histories of this tribe remain scant, yet we are fortunate enough to have the Journals of Reverend James Smith and a Mr. Ronald Brown as archival material
 
-      <div className="ticks"></div>
+                </h3>
+              </div>
+              <img src='favicon.svg' style={{ flex: 2, height: 'auto', display: 'block' }} />
+            </div>
+            <div style={{ display: 'flex', flexDirection: 'row' }}>
+              <div className='textbg'>
+                <h2 style={{textAlign: 'center'}}>
+                  A Welcoming Yet Antiquated Society
+                </h2>
+                <h3>
+                Umuofia was a tribe in the primitive lower Niger around the turn of the 19th century. A tribe that strongly resisted liberation from much more primordial traditions of the past. Ultimately falling into irrelevancy due to their resistance towards missionaries attempting to help the tribes of the lower Niger into modernity. 
+                <br/><br/>
+                Accounts and histories of this tribe remain scant, yet we are fortunate enough to have the Journals of Reverend James Smith and a Mr. Ronald Brown as archival material
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
+                </h3>
+              </div>
+                
+            </div>
+          </div>
+          
+          
+            
         </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
+              
+                
+    </div>
   )
 }
 
