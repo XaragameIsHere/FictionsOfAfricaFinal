@@ -70,7 +70,9 @@ function App() {
                   The Church Burning
                 </h2>
                 <h3>
-                  Reverend Smith recounts, that on a Sunday afternoon, after church was letting out and some of the elder locals were carrying out
+                  Reverend Smith recounts, that on a bright Sunday afternoon, after church was letting out and some of the elder locals were carrying out a primitive tradition. A well meaning convert that went by the name of Enoch was struck by a cane merely for a having a spirited discussion in the presence of their elders. In pain, Enoch fell to the ground the elder accidentally let his mask fall onto Enoch
+                  <br/><br/>
+                  Enoch, in fear, fled to the church hoping that Mr. Smith would provide him safety from the furious mob, likely unsure of what they were even angry about.
                 </h3>
               </div>
                 
