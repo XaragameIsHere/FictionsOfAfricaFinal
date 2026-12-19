@@ -18,20 +18,26 @@ function App() {
         <div id="page-content" style={{margin: 0, overflowY: 'scroll', display: 'flex', height: '100%', justifyContent: 'space-around'}}>
           
           <div style={{ display: 'flex', flexDirection: 'column', width: '100%' }}>
-            <div style={{ display: 'flex', flexDirection: 'row', alignItems: 'stretch', maxHeight: '60vh' }}>
-              
-              <div className='textbg'>
-                <h2 style={{textAlign: 'center'}}>
-                  Umuofia: A Safari into the past
-                </h2>
-                <h3>
-                Umuofia was a tribe in the primitive lower Niger around the turn of the 19th century. A tribe that strongly resisted liberation from much more primordial traditions of the past. Ultimately falling into irrelevancy due to their resistance towards missionaries attempting to help the tribes of the lower Niger into modernity. 
-                <br/><br/>
-                Accounts and histories of this tribe remain scant, yet we are fortunate enough to have the Journals of Reverend James Smith and a Mr. Ronald Brown as archival material
+            <div className='textbg' style={{ width: '100%', display: 'flow-root' }}>
+              <img
+                src='https://cdn.sanity.io/images/cctd4ker/production/e15142a2e3c3a54f1ba2357558138189792d6203-1520x720.jpg?w=1920&q=75&fit=clip&auto=format'
+                style={{
+                  float: 'right',
+                  width: '60%',
+                  maxWidth: '760px',      // the "maxed out" size, adjust to taste
+                  height: 'auto',
+                  margin: '0 0 1rem 1.5rem',
+                }}
+              />
 
-                </h3>
-              </div>
-              <img src='https://cdn.sanity.io/images/cctd4ker/production/e15142a2e3c3a54f1ba2357558138189792d6203-1520x720.jpg?w=1920&q=75&fit=clip&auto=format' style={{ flex: 2,  height: 'auto', display: 'block' }} />
+              <h2 style={{ textAlign: 'center' }}>
+                Umuofia: A Safari into the past
+              </h2>
+              <h3>
+                Umuofia was a tribe in the primitive lower Niger around the turn of the 19th century. A tribe that strongly resisted liberation from much more primordial traditions of the past. Ultimately falling into irrelevancy due to their resistance towards missionaries attempting to help the tribes of the lower Niger into modernity.
+                <br /><br />
+                Accounts and histories of this tribe remain scant, yet we are fortunate enough to have the Journals of Reverend James Smith and a Mr. Ronald Brown as archival material
+              </h3>
             </div>
             <div style={{ display: 'flex', flexDirection: 'row' }}>
               <div className='textbg'>
