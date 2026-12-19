@@ -48,6 +48,33 @@ function App() {
               </div>
                 
             </div>
+            <div style={{ display: 'flex', flexDirection: 'row' }}>
+              <div className='textbg'>
+                <h2 style={{textAlign: 'center'}}>
+                  Tensions Rising
+                </h2>
+                <h3>
+                  After Some time, Mr. Brown decided to go into retirement. Seeing that his work of spreading civilization was largely finished. Taking up the task behind him was a Reverend James Smith. Who recognized that there was still far more work to be accomplished in spreading Christianity and civilization to the region.
+                  <br/><br/>
+                  After seeing unspeakable acts like Stillborn mutilation being undertaken by the locals, Reverend Smith decided to take firmer boundaries. Suspending a woman from the church after witnessing such a heinous act.
+                  <br/><br/>
+                  Despite his attempts to spread his word in peace while still abiding by his morality. The many elder locals remained stubborn in their tolerance. Eventually that stubborness would result in one of the more heinous acts undertaken by the locals.
+                </h3>
+              </div>
+                
+            </div>
+
+            <div style={{ display: 'flex', flexDirection: 'row' }}>
+              <div className='textbg'>
+                <h2 style={{textAlign: 'center'}}>
+                  The Church Burning
+                </h2>
+                <h3>
+                  Reverend Smith recounts, that on a Sunday afternoon, after church was letting out and some of the elder locals were carrying out
+                </h3>
+              </div>
+                
+            </div>
           </div>
           
           
