@@ -73,6 +73,28 @@ function App() {
                   Reverend Smith recounts, that on a bright Sunday afternoon, after church was letting out and some of the elder locals were carrying out a primitive tradition. A well meaning convert that went by the name of Enoch was struck by a cane merely for a having a spirited discussion in the presence of their elders. In pain, Enoch fell to the ground the elder accidentally let his mask fall onto Enoch
                   <br/><br/>
                   Enoch, in fear, fled to the church hoping that Mr. Smith would provide him safety from the furious mob, likely unsure of what they were even angry about.
+                  <br /><br />
+                  When the mob arrived Reverend Smith Bravely stood his ground. Proclaiming that his house of god is for all and that they were welcome to come join him to peacefully sort out grievances.
+                  <br /><br />
+                  Hearing that, the mob promptly burned down the church with no casualties, but fear being stricken into his loyal followers.
+                  <br/><br/>
+                  Members of the mob were fined a total of 250 bags of cowries. A fine easily paid by the tribe
+                </h3>
+              </div>
+                
+            </div>
+
+            <div style={{ display: 'flex', flexDirection: 'row' }}>
+              <div className='textbg'>
+                <h2 style={{textAlign: 'center'}}>
+                  The Murder of Messenger Lyle Manning
+                </h2>
+                <h3>
+                  The day after the heinous attack on sacred ground, another horrific act took place. Dutiful Court Messenger Lyle Manning caught wind of a possible planning of yet another violent act against the Queen's government. Hearing this he decides bravely to break up this meeting.
+                  <br /><br />
+                  After peacefully requesting the crowd to disperse, one man in the crowd moves swiftly and slams the machete into the messenger's head. Killing him instantly, witnesses recount the cowardly man leaving promptly without a word.
+                  <br /><br />
+                  A day later District Commissioner Brian Bradley would arrive at the strange man's compound only to find his lifeless black and cowardly corpse dangling from a tree.
                 </h3>
               </div>
                 
